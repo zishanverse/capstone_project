@@ -1,0 +1,4 @@
+# This file preserves the models/ directory in git.
+# On Streamlit Cloud, local model files are NOT included.
+# The app automatically loads BERT and DistilBERT from HuggingFace Hub,
+# and LR, NB, LSTM models from this directory if they exist locally.

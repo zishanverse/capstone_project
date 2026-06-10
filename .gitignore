@@ -1,0 +1,80 @@
+# ============================================================
+#  Capstone NLP Project — .gitignore
+# ============================================================
+
+# ── Assignment PDF (exclude per project requirement) ────────
+Capstone_project_NLP.pdf
+
+# ── Jupyter Notebook (training scratch, large outputs) ──────
+Copy_of_assignment_7_nlp.ipynb
+
+# ── Python Cache ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+
+# ── Virtual Environments ────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── Large Datasets (too big for git, 66 MB+) ────────────────
+data/IMDB Dataset.csv
+data/labeled_data.csv
+data/Resume/
+data/data/
+data/tokenized_dataset/
+
+# ── Model Weights & Checkpoints (binary, large) ─────────────
+models/*.joblib
+models/*.pt
+models/*.onnx
+models/*.bin
+models/bert_model_best/
+models/distilbert_model_best/
+models/roberta_model_best/
+models/bert_model_onnx/
+models/*.torchscript
+
+# ── Training Outputs & Intermediate Plots ───────────────────
+outputs/
+plots/
+
+# ── Environment & Secrets ───────────────────────────────────
+.env
+.env.local
+secrets.toml
+
+# ── OS & Editor Noise ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ── HuggingFace & Torch Cache ───────────────────────────────
+.cache/
+*.arrow
+*.npy
+
+# ── Streamlit local dev state ───────────────────────────────
+.streamlit/secrets.toml
+
+# ── pytest / testing artifacts ──────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+tests/__pycache__/
+tests/outputs/

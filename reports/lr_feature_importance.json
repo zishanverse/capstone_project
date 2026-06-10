@@ -1,0 +1,166 @@
+{
+    "positive": [
+        {
+            "word": "best",
+            "coefficient": 4.650677115908825
+        },
+        {
+            "word": "powerful",
+            "coefficient": 4.499280345160512
+        },
+        {
+            "word": "remarkable",
+            "coefficient": 4.407651070751649
+        },
+        {
+            "word": "hilarious",
+            "coefficient": 4.245219908030206
+        },
+        {
+            "word": "beautiful",
+            "coefficient": 4.176834633034968
+        },
+        {
+            "word": "heart",
+            "coefficient": 4.1287322513012095
+        },
+        {
+            "word": "fun",
+            "coefficient": 4.019240543004867
+        },
+        {
+            "word": "solid",
+            "coefficient": 4.0071275418355
+        },
+        {
+            "word": "fascinating",
+            "coefficient": 3.9633549193710005
+        },
+        {
+            "word": "enjoyable",
+            "coefficient": 3.9597406909557704
+        },
+        {
+            "word": "love",
+            "coefficient": 3.9019691336990032
+        },
+        {
+            "word": "terrific",
+            "coefficient": 3.8243208180431174
+        },
+        {
+            "word": "good",
+            "coefficient": 3.759883936922547
+        },
+        {
+            "word": "beautifully",
+            "coefficient": 3.7161097236399083
+        },
+        {
+            "word": "refreshing",
+            "coefficient": 3.601756217429422
+        },
+        {
+            "word": "intriguing",
+            "coefficient": 3.5314694513653726
+        },
+        {
+            "word": "entertaining",
+            "coefficient": 3.494640151372041
+        },
+        {
+            "word": "touching",
+            "coefficient": 3.4788955724430584
+        },
+        {
+            "word": "sweet",
+            "coefficient": 3.4628487316605447
+        },
+        {
+            "word": "wonderful",
+            "coefficient": 3.4593604176606365
+        }
+    ],
+    "negative": [
+        {
+            "word": "lack",
+            "coefficient": -5.897350719837588
+        },
+        {
+            "word": "bad",
+            "coefficient": -5.431269904520646
+        },
+        {
+            "word": "worst",
+            "coefficient": -5.399379787600977
+        },
+        {
+            "word": "nt",
+            "coefficient": -5.15177144811236
+        },
+        {
+            "word": "dull",
+            "coefficient": -4.5530337567396595
+        },
+        {
+            "word": "neither",
+            "coefficient": -4.46867064696517
+        },
+        {
+            "word": "devoid",
+            "coefficient": -4.401159456685364
+        },
+        {
+            "word": "fails",
+            "coefficient": -4.361189829953811
+        },
+        {
+            "word": "lacking",
+            "coefficient": -4.309410603155775
+        },
+        {
+            "word": "less",
+            "coefficient": -4.279048626844773
+        },
+        {
+            "word": "flat",
+            "coefficient": -4.2756441792739155
+        },
+        {
+            "word": "none",
+            "coefficient": -4.223898917437816
+        },
+        {
+            "word": "mess",
+            "coefficient": -4.21545450802598
+        },
+        {
+            "word": "waste",
+            "coefficient": -4.015103284803022
+        },
+        {
+            "word": "depressing",
+            "coefficient": -3.8546126088416117
+        },
+        {
+            "word": "stupid",
+            "coefficient": -3.8118011731784076
+        },
+        {
+            "word": "failure",
+            "coefficient": -3.551230808668642
+        },
+        {
+            "word": "bore",
+            "coefficient": -3.5160367963277612
+        },
+        {
+            "word": "dumb",
+            "coefficient": -3.504219991858106
+        },
+        {
+            "word": "unfunny",
+            "coefficient": -3.4950805728874603
+        }
+    ]
+}
