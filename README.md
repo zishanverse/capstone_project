@@ -139,27 +139,3 @@ If you run it on a server or locally, it will provide a link (typically `http://
 
 ---
 
-## Deploying to Streamlit Community Cloud
-
-You can showcase this production sentiment dashboard live on the web for free using **Streamlit Community Cloud**:
-
-### Step-by-Step Deployment Guide
-
-1. **Push your Code to GitHub**:
-   - Create a new public repository on GitHub.
-   - Push your project files (ensure you include the `app/` folder, `src/` folder, `requirements.txt`, and `README.md`).
-   - *Note*: You do **not** need to upload the large `models/` directory to Git. The application is configured to automatically download state-of-the-art BERT and DistilBERT sentiment classifiers from the Hugging Face Hub if local files are missing.
-
-2. **Sign Up / Log In to Streamlit Community Cloud**:
-   - Go to [Streamlit Community Cloud](https://share.streamlit.io/).
-   - Sign in with your GitHub account.
-
-3. **Deploy the App**:
-   - Click the **"New app"** button.
-   - Choose your repository, branch, and set the **Main file path** to:
-     ```text
-     app/app.py
-     ```
-   - Click **"Deploy"**!
-
-Streamlit will provision a container, install all packages from your `requirements.txt`, and launch your dashboard with a live, shareable URL.
